@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="cart.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Scripts -->
+  <script src="cart.js" defer></script>
+</head>
+<body>
+
+  <!-- ================= NAVBAR WITH CART ICON ================= -->
+  <header class="header">
+    <nav class="navbar">
+      <h2 class="logo">Coffee House</h2>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+
+      <!-- CART ICON -->
+      <i class="fa-solid fa-cart-shopping" id="open-cart"></i>
+    </nav>
+  </header>
+
+
+  <!-- ================= CART PANEL ================= -->
+  <div id="cart-panel" class="cart-panel">
+
+    <!-- CART HEADER -->
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart" class="close-cart">&times;</button>
+    </div>
+
+    <!-- CART ITEMS -->
+    <ul id="cart-items" class="cart-items"></ul>
+
+    <!-- CART FOOTER -->
+    <div class="cart-footer">
+      <div class="cart-total">
+        Total: $<span id="cart-total-price">0</span>
+      </div>
+      <button class="checkout-btn">Checkout</button>
+    </div>
+
+  </div>
+
+
+  <!-- ================= DUMMY CONTENT (OPTIONAL) ================= -->
+  <section class="placeholder">
+    <h1>Cart Preview Page</h1>
+    <p>This page only shows the working cart panel. Add items from menu pages.</p>
+  </section>
+
+</body>
+</html>
+

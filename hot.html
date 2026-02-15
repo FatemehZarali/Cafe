@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hot Beverages</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="cart.css" />
+<link rel="stylesheet" href="hot.css" />
+
+
+  <!-- Scripts -->
+  <script src="cart.js" defer></script>
+  <script src="hot.js" defer></script>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="nav-left">
+        <h2 class="logo">Coffee House</h2>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <i class="fa-solid fa-cart-shopping" id="open-cart"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= CART PANEL ================= -->
+  <div id="cart-panel" class="cart-panel">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart" class="close-cart">&times;</button>
+    </div>
+
+    <ul id="cart-items" class="cart-items"></ul>
+
+    <div class="cart-footer">
+      <div class="cart-total">Total: $<span id="cart-total-price">0</span></div>
+      <button class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero">
+    <h1 class="hero-title">Hot Beverages</h1>
+    <p class="hero-desc">Warm • Comforting • Coffeehouse Quality</p>
+  </section>
+
+  <!-- ================= MENU GRID ================= -->
+  <section class="menu-grid">
+
+    <!-- ITEM 1 -->
+    <div class="menu-item">
+      <div class="image-container">
+        <img src="hot/—Pngtree—assorted coffee cups including cappuccino_20762869.png" alt="Espresso" />
+      </div>
+      <h3>Espresso</h3>
+      <p>Concentrated shot of rich espresso — small but powerful.</p>
+      <span class="price">$2.20</span>
+      <button
+        class="add-to-cart"
+        data-name="Espresso"
+        data-price="2.20"
+        data-image="hot/—Pngtree—assorted coffee cups including cappuccino_20762869.png"
+      >Add to Cart</button>
+    </div>
+
+    <!-- ITEM 2 -->
+    <div class="menu-item">
+      <div class="image-container">
+        <img src="hot/2.png" alt="Cappuccino" />
+      </div>
+      <h3>Cappuccino</h3>
+      <p>Espresso balanced with steamed milk and a thick foam layer.</p>
+      <span class="price">$3.50</span>
+      <button
+        class="add-to-cart"
+        data-name="Cappuccino"
+        data-price="3.50"
+        data-image="hot/2.png"
+      >Add to Cart</button>
+    </div>
+
+    <!-- ITEM 3 -->
+    <div class="menu-item">
+      <div class="image-container">
+        <img src="hot/—Pngtree—delicious cappuccino coffee cup with_19991380.png" alt="Latte" />
+      </div>
+      <h3>Latte</h3>
+      <p>Smooth espresso with lots of steamed milk — a gentle favourite.</p>
+      <span class="price">$3.80</span>
+      <button
+        class="add-to-cart"
+        data-name="Latte"
+        data-price="3.80"
+        data-image="hot/—Pngtree—delicious cappuccino coffee cup with_19991380.png"
+      >Add to Cart</button>
+    </div>
+
+    <!-- ITEM 4 -->
+    <div class="menu-item">
+      <div class="image-container">
+        <img src="hot/11415014.png" alt="Hot Chocolate" />
+      </div>
+      <h3>Hot Chocolate</h3>
+      <p>Creamy, chocolatey and topped with marshmallows on request.</p>
+      <span class="price">$3.10</span>
+      <button
+        class="add-to-cart"
+        data-name="Hot Chocolate"
+        data-price="3.10"
+        data-image="hot/11415014.png"
+      >Add to Cart</button>
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <p>© 2025 Coffee House — Crafted with ☕</p>
+  </footer>
+</body>
+</html>

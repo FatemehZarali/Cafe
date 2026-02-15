@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Special Combo</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="special-combo.css" />
+  <link rel="stylesheet" href="cart.css" />
+
+  <!-- Scripts -->
+  <script src="cart.js" defer></script>
+  <script src="special-combo.js" defer></script>
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <nav class="navbar">
+      <div class="nav-left">
+        <h2 class="logo">Coffee House</h2>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <i class="fa-solid fa-cart-shopping" id="open-cart"></i>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================= CART PANEL ================= -->
+  <div id="cart-panel" class="cart-panel">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="close-cart" class="close-cart">&times;</button>
+    </div>
+
+    <ul id="cart-items" class="cart-items"></ul>
+
+    <div class="cart-footer">
+      <div class="cart-total">Total: $<span id="cart-total-price">0</span></div>
+      <button class="checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero">
+    <h1 class="hero-title">Special Combo</h1>
+    <p class="hero-desc">Exclusive • Delicious • Combo Deals</p>
+  </section>
+
+  <!-- ================= MENU GRID ================= -->
+  <section class="menu-grid">
+
+    <!-- ITEM 1 -->
+    <div class="menu-item">
+      <div class="image-container">
+        <img src="1/vecteezy_delicious-chicken-shawarma-wrap-with-fresh-vegetables-and_73449808.png" alt="Chicken Wrap Combo" />
+      </div>
+      <h3>Chicken Wrap Combo</h3>
+      <p>Grilled chicken wrap served with fries and a soft drink.</p>
+      <span class="price">$7.50</span>
+      <button
+        class="add-to-cart"
+        data-name="Chicken Wrap Combo"
+        data-price="7.50"
+        data-image="1/vecteezy_delicious-chicken-shawarma-wrap-with-fresh-vegetables-and_73449808.png"
+      >Add to Cart</button>
+    </div>
+
+    <!-- ITEM 2 -->
+    <div class="menu-item">
+      <div class="image-container">
+        <img src="1/vecteezy_crispy-fish-sticks-fries-broccoli-lemon-wedge-on-white-plate_72433717.png" alt="Fish & Chips Combo" />
+      </div>
+      <h3>Fish & Chips Combo</h3>
+      <p>Crispy fried fish with golden fries and tartar sauce.</p>
+      <span class="price">$8.20</span>
+      <button
+        class="add-to-cart"
+        data-name="Fish & Chips Combo"
+        data-price="8.20"
+        data-image="1/vecteezy_crispy-fish-sticks-fries-broccoli-lemon-wedge-on-white-plate_72433717.png"
+      >Add to Cart</button>
+    </div>
+
+    <!-- ITEM 3 -->
+    <div class="menu-item">
+      <div class="image-container">
+        <img src="1/vecteezy_a-salad-with-tomatoes-cucumbers-onions-and-lettuce_72727305.png" alt="Veggie Salad Combo" />
+      </div>
+      <h3>Veggie Salad Combo</h3>
+      <p>Fresh garden salad served with garlic bread and lemonade.</p>
+      <span class="price">$6.80</span>
+      <button
+        class="add-to-cart"
+        data-name="Veggie Salad Combo"
+        data-price="6.80"
+        data-image="1/vecteezy_a-salad-with-tomatoes-cucumbers-onions-and-lettuce_72727305.png"
+      >Add to Cart</button>
+    </div>
+
+    <!-- ITEM 4 -->
+    <div class="menu-item">
+      <div class="image-container">
+        <img src="1/vecteezy_delicious-grilled-steak-with-golden-french-fries-white-plate_58270450.png" alt="Steak & Fries Combo" />
+      </div>
+      <h3>Steak & Fries Combo</h3>
+      <p>Juicy steak with crispy fries and a soft drink.</p>
+      <span class="price">$12.50</span>
+      <button
+        class="add-to-cart"
+        data-name="Steak & Fries Combo"
+        data-price="12.50"
+        data-image="1/vecteezy_delicious-grilled-steak-with-golden-french-fries-white-plate_58270450.png"
+      >Add to Cart</button>
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <p>© 2025 Coffee House — Crafted with ☕</p>
+  </footer>
+</body>
+</html>

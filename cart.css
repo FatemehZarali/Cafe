@@ -1,0 +1,174 @@
+/* ============ CART PANEL BASE ============ */
+.cart-panel {
+  position: fixed;
+  top: 0;
+  right: -380px;
+  width: 350px;
+  height: 100%;
+  background: #2c1a14; /* قهوه‌ای تیره موکا */
+  color: #fff;
+  padding: 22px;
+  box-shadow: -6px 0 25px rgba(0,0,0,0.4);
+  transition: 0.4s ease;
+  z-index: 99999;
+}
+
+.cart-panel.open {
+  right: 0;
+}
+
+/* ============ CART HEADER ============ */
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.close-cart {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.close-cart:hover {
+  color: #d9b18f;
+  transform: scale(1.1);
+}
+
+/* ============ ITEMS LIST ============ */
+.cart-items {
+  list-style: none;
+  max-height: 63%;
+  overflow-y: auto;
+  padding-right: 3px;
+}
+
+.cart-items li {
+  background: #3a221c; /* موکا تیره */
+  padding: 15px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  display: grid;
+  grid-template-columns: 58px 1fr 70px;
+  gap: 10px;
+  position: relative;
+  animation: fadeItem 0.4s ease;
+}
+
+/* حذف × گوشه بالا سمت راست */
+.cart-items li .remove-btn {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 1.2rem;
+  color: #ff8e8e;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cart-items li .remove-btn:hover {
+  color: #ff5d5d;
+  transform: scale(1.2);
+}
+
+/* تصویر محصول */
+.cart-items img {
+  width: 58px;
+  height: 58px;
+  border-radius: 12px;
+  object-fit:scale-down;
+}
+
+/* اطلاعات محصول */
+.info .name {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.info .price {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+
+/* ============ QUANTITY BOX ============ */
+.qty-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.qty-btn {
+  background: #c89f7e;
+  border: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #2c1a14;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.qty-btn:hover {
+  background: #e7c8ad;
+}
+
+.qty {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+/* ============ FOOTER ============ */
+.cart-footer {
+  margin-top: 20px;
+  border-top: 1px solid #5b3f36;
+  padding-top: 15px;
+}
+
+.cart-total {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: #8b5e3c;
+  color: white;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #6e472c;
+}
+
+/* ============ CART OPEN BUTTON IN NAVBAR ============ */
+#open-cart {
+  font-size: 1.4rem;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#open-cart:hover {
+  transform: scale(1.15);
+  color: #dcbfa6;
+}
+
+/* ============ ANIMATIONS ============ */
+@keyframes fadeItem {
+  from { opacity: 0; transform: translateX(15px); }
+  to { opacity: 1; transform: translateX(0); }
+}
